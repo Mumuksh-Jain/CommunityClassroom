@@ -1,0 +1,17 @@
+cd :go to a desired directory
+ls : list all items in current directory
+ls -a  :  show hidden items (starting with . )
+touch : create a text file
+git init : create an empty git repository
+git status : show the status of the file or any change
+git add : for commiting files
+git commit -m "" : -m is for message and saving
+vi : open text file
+cat : name what is available in txt file
+git log : check commits time and date 
+rm -rf : delete file
+git reset (commit id paste) : remove all commits after the commit id
+git stash : basically it removes the file and go  back to original project
+git stash pop : Adds all the files created and removed by stash
+git stash clear : Permanently delete the files removed by stash
+git remote add origin : add files in folder to GitHub repository
